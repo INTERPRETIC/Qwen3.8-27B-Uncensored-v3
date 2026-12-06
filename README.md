@@ -32,6 +32,7 @@ DOI: [10.57967/hf/11540](https://doi.org/10.57967/hf/11540)
 | [BF16](https://huggingface.co/InterpreticAI/Qwen3.8-27B-Uncensored-v3) | 54.7 GB | vLLM, Transformers |
 | [GGUF Q4_K_M](https://huggingface.co/InterpreticAI/Qwen3.8-27B-Uncensored-v3-GGUF) | 16.6 GB | llama.cpp, LM Studio · one 24 GB GPU |
 | [GGUF IQ3_XXS](https://huggingface.co/InterpreticAI/Qwen3.8-27B-Uncensored-v3-IQ3_XXS-GGUF) | 10.2 GB | llama.cpp, LM Studio · one 12 GB GPU |
+| [MLX 4-bit](https://huggingface.co/InterpreticAI/Qwen3.8-27B-Uncensored-v3-MLX-4bit) | 16.1 GB | mlx-lm on Apple silicon |
 
 No multi-token prediction (MTP) head, as in Arete-27B. For MTP, use [Qwen3.8-27B-Uncensored-v2](https://github.com/INTERPRETIC/Uncensored-v2).
 
